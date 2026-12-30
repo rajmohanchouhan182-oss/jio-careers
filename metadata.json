@@ -1,0 +1,6 @@
+{
+  "name": "Jio Careers",
+  "description": "Explore career opportunities across India in technology, digital marketing, data analytics, sales, customer support, and finance in this modern Jio Careers portal demo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
